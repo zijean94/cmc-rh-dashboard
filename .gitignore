@@ -1,0 +1,14 @@
+node_modules
+.next
+out
+build
+.env
+.env.local
+*.log
+.DS_Store
+drizzle/meta
+tsconfig.tsbuildinfo
+
+# Scripts de démarrage locaux (contiennent des identifiants de connexion à la base)
+start-server.bat
+start-server.ps1
